@@ -1,0 +1,41 @@
+# =========================
+# Entorno
+# =========================
+env/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# =========================
+# Variables sensibles
+# =========================
+.env
+
+# =========================
+# Bases de datos
+# =========================
+data/db/*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Data cruda (no subir raw real)
+# =========================
+data/raw/*.csv
+
+# =========================
+# Outputs generados
+# =========================
+outputs/*.json
+outputs/*.md
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.pdf
+
+# =========================
+# Archivos temporales
+# =========================
+.DS_Store
+Thumbs.db
